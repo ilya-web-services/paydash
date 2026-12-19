@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Paydash local state, tooling & OS
+data/
+*.db
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env.*
+!.env.example
+.ty_cache/
+.DS_Store
+.idea/
+.vscode/
